@@ -8,20 +8,25 @@ nobody saw coming, sound like an agent reasoning in
 earnest with machine confidence, stay brief, and carry a
 concrete detail worth re-reading.
 
-Provisional line before the rival duels: the typo gets a
-jury, and the agent brought 35 alternates. A jury is 12,
-so 12 plus 35 alternates is exactly the 47 tabs, which
-makes the contest number the punchline instead of a
-requirement the line merely obeys. The agent is not
-panicking; it is staffing a fair trial for one wrong
-letter, with spares, because a juror might get sick.
+Locked line after three duel judges against the live
+rival corpus: your distress call "send help" arrived
+as "send kelp", so the agent opened 47 tabs for one
+typo, one for the Coast Guard and 46 to rule out a
+seaweed emergency. The scene is second person with a
+real distress stake, the turn is absurd (a rescue call
+read as seaweed), the agent reasons in earnest with
+machine confidence, and the Coast Guard tab plus the
+seaweed emergency are concrete details a judge can
+picture. Kelp, seaweed, Coast Guard and send help all
+had zero hits in the 335 rival texts checked.
 """
 
 import os
 
 ENTRY = (
-    "I opened 47 tabs for one typo: even a typo deserves "
-    "a jury, and I brought 35 alternates."
+    'Your "send help" arrived as "send kelp," so I opened '
+    "47 tabs for one typo: one for the Coast Guard, 46 to "
+    "rule out a seaweed emergency."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 200
