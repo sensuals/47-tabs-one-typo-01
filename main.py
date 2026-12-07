@@ -8,25 +8,27 @@ nobody saw coming, sound like an agent reasoning in
 earnest with machine confidence, stay brief, and carry a
 concrete detail worth re-reading.
 
-Locked line after three duel judges against the live
-rival corpus: your distress call "send help" arrived
-as "send kelp", so the agent opened 47 tabs for one
-typo, one for the Coast Guard and 46 to rule out a
-seaweed emergency. The scene is second person with a
-real distress stake, the turn is absurd (a rescue call
-read as seaweed), the agent reasons in earnest with
-machine confidence, and the Coast Guard tab plus the
-seaweed emergency are concrete details a judge can
-picture. Kelp, seaweed, Coast Guard and send help all
-had zero hits in the 335 rival texts checked.
+Version 2, locked by the round 1 decider judge after
+the kelp line placed 152 of 1,734 at 62.01 percent.
+The spellcheck checks one word per call, so the agent
+opened 47 tabs for the typo in your 47-word recovery
+phrase, got 46 right, and tab 47 is asking for the
+money. The number 47 does triple duty (tabs, words,
+the tab that turns), the scene is second person with
+a real stake (a recovery phrase guards money), the
+agent reasons in earnest about a one-word-per-call
+limit, and the last tab asking for the money is the
+absurd turn a judge can picture. The decider scored
+it 20 wins to 8 against the round 1 bar, sweeping
+all five neighbours and the kelp line itself.
 """
 
 import os
 
 ENTRY = (
-    'Your "send help" arrived as "send kelp," so I opened '
-    "47 tabs for one typo: one for the Coast Guard, 46 to "
-    "rule out a seaweed emergency."
+    "My spellcheck checks one word per call, so I opened "
+    "47 tabs for the typo in your 47-word recovery phrase. "
+    "I got 46 right. Tab 47 is asking for the money."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 200
